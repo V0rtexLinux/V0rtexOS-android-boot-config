@@ -1,0 +1,10 @@
+{
+  "os_mode": "v0rtex_os_qemu",
+  "resolution": "auto",
+  "ram_disk_size_mb": 1024,
+  "vnc_port": 5901,
+  "theme": "v0rtex_dark",
+  "welcome_message": "V0RTEX OS ACTIVATED. HARDWARE KEY VERIFIED.",
+  "security_level": "amnesia_live_boot",
+  "repository": "https://github.com/V0rtexLinux/V0rtexOS.git"
+}
